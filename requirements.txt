@@ -1,0 +1,13 @@
+# Core Scientific & Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Data Visualization
+matplotlib>=3.7.0
+
+# Interactive Development Environment
+notebook>=7.0.0
+ipykernel>=6.25.0
+
+# Automated Testing Framework
+pytest>=7.4.0
